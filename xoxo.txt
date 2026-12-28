@@ -1,1 +1,6 @@
-ksb chzj
+Aman Bhairi 
+This is to practice git and github 
+Initaiily I have created a git reporistory using "git init" and then I chexked teh status of the repository using "git status".
+then I created this file and wrote something , and the pushed the into git with "gti add ." and then committed into the repository with "git commit".
+and now I am making some more changes.
+

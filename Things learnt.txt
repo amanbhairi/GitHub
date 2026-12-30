@@ -1,2 +1,30 @@
-Som I have successfully understod how to create got repository and link it our folder in local computer, I have understood branching.
-I have covered forking and pull requests I have also made a pull request!!!
+**Git and GitHub basics**
+
+**Git and GitHub**
+Git is a tool that tracks changes to your code on your computer. GitHub is a website that hosts Git repositories online so you can back them up and collaborate.
+
+**Repository**
+A repository (repo) is a project folder whose history Git tracks. Create one with `git init`, or copy an existing one with `git clone <url>`.
+
+**Staging, committing and pushing**
+`git add <file>` stages a change, `git commit -m "message"` saves it in your local history, and `git push` uploads your commits to GitHub. `git status` shows what is staged, unstaged or untracked.
+
+**Branching**
+A branch is a separate line of development, so you can try something without disturbing the stable code. `git switch -c <name>` creates a branch and moves to it.
+
+**Merging**
+Merging brings one branch's changes into another. Switch to the receiving branch, then run `git merge <name>`. If both branches changed the same lines differently, you get a conflict to resolve by hand.
+
+**Fork**
+A fork is your own copy of someone else's repository on GitHub. You can change it freely without affecting the original. You usually then clone your fork to your PC.
+
+**Pull request**
+A pull request (PR) asks for changes from one branch or fork to be merged into another. Others can review and discuss them before merging.
+
+**Typical contribution workflow**
+1. Fork the repository.
+2. Clone your fork.
+3. Create a branch.
+4. Make changes, then add and commit them.
+5. Push the branch to your fork.
+6. Open a pull request to the original repository.

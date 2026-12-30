@@ -1,0 +1,2 @@
+Som I have successfully understod how to create got repository and link it our folder in local computer, I have understood branching.
+I have covered forking and pull requests I have also made a pull request!!!
